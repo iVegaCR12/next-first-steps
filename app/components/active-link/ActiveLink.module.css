@@ -1,0 +1,15 @@
+
+.link {
+  margin-right: 0.5rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.link:hover {
+  text-decoration: underline;
+  color: #60a5fa;
+}
+
+.active-link {
+  color: #2563eb;
+  font-weight: 600;
+}
